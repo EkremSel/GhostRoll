@@ -5,6 +5,10 @@
     - !<own> 00000000-0000-0065-0000-000000000064
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> f5d74682-203a-4970-81ea-9fa7b88c96bb
+    - !<own> 05beb950-61d0-412b-af9f-c6c601ea6746
+    - !<own> 0b8a9555-1113-48ca-b067-ad5379015442
+    - !<own> 478d94db-8a31-4102-833e-580adafad8f3
+    - !<own> f837c4c6-8753-45d4-9fd8-74093646efc3
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -30,7 +34,7 @@
     Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
     HasSegmentScaleCompensation: false
   Children:
-    []
+    - !<own> 5797d68b-a967-4cfe-90ba-ea1c2994e7b8
   Components:
     - !<own> 00000000-0000-0065-0000-000000000065
     - !<own> e5553c8a-0b7e-4ef4-92d9-3e1318fb82c1
@@ -237,6 +241,23 @@
     []
   Components:
     []
+- !<SceneObject/05beb950-61d0-412b-af9f-c6c601ea6746>
+  PrefabRemaps:
+    []
+  Name: GhostRollRoot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -75.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 42d459e8-19da-4862-9ece-4799eb6756be
+    - !<own> a33d8f46-6980-4c1b-8ed4-20746f4a0042
+    - !<own> 41a4b128-2b55-4a80-b079-31e0bf9d860b
+  Components:
+    - !<own> e095ca4a-8bb7-40c8-a320-31b9e1f8dbbf
 - !<ScriptComponent/0847d2bb-a13f-4c4a-a404-169f67308f6f>
   PrefabRemaps:
     []
@@ -301,6 +322,22 @@
     - !<own> 05147ea1-cb6b-4629-9484-199a4aa4d92a
   Components:
     []
+- !<SceneObject/0b8a9555-1113-48ca-b067-ad5379015442>
+  PrefabRemaps:
+    []
+  Name: AiPreviewAgent Handler
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 292c7815-3bf0-43ef-a124-b6fe6fd5b27e
+    - !<own> fad8f075-f935-4d48-8f94-811b8aef912f
 - !<SceneObject/0c355300-e635-47c1-a8c3-5ddef30b8824>
   PrefabRemaps:
     []
@@ -346,6 +383,23 @@
     - !<own> bbcddeb1-2c47-482e-861a-4f2d74fda27a
   Components:
     []
+- !<AudioComponent/0f72323a-2fb3-428d-8ee5-337f3b823a7a>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> efee5157-99b6-42cf-9661-faff1e5ef858
+  EnableAutoplayLoop: false
+  Volume: 0.800000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
 - !<SceneObject/0f983d21-20bc-4d89-a991-fbb95bacbd64>
   PrefabRemaps:
     []
@@ -448,6 +502,37 @@
     []
   Components:
     []
+- !<SceneObject/199854d7-c528-48aa-a663-24d4e8c7d94c>
+  PrefabRemaps:
+    []
+  Name: ControlBarRoot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 26.700001, z: 4.400000}
+    Rotation: {x: -18.200001, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1d81ac80-68c0-4c21-99c5-27fe3a7fbf8d
+- !<ScriptComponent/1d81ac80-68c0-4c21-99c5-27fe3a7fbf8d>
+  PrefabRemaps:
+    []
+  Name: GhostRollControlBarUI
+  Enabled: true
+  ScriptAsset: !<reference> a1ce45ed-41cc-4612-ab9e-7d31b201ec2c
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<RenderMeshVisual/1f969daa-5809-4500-b314-98d91ccba131>
   PrefabRemaps:
     []
@@ -483,6 +568,21 @@
     []
   Components:
     - !<own> e1031f7e-3474-489f-a529-282f7192f812
+- !<SceneObject/20f8350a-9347-446c-872d-ff149e465eec>
+  PrefabRemaps:
+    []
+  Name: StepCardRoot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 40.000000, z: 0.000000}
+    Rotation: {x: -18.200001, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 325b3634-1088-47f0-bbe6-d4f7782df4e2
 - !<SceneObject/23018601-1041-4785-a20e-9ad5ab722f95>
   PrefabRemaps:
     []
@@ -630,6 +730,22 @@
     ring-3_end_end_end: !<reference> b93dfa60-41bd-4999-ac0f-4b2f1df2bdaf
     thumb-3_end_end_end_end: !<reference> 08e3cc22-f2e1-49fb-9ddc-145fe6547ce3
     pinky-3_end_end: !<reference> d08269e3-acd4-4156-b5b9-477ca259611d
+- !<ScriptComponent/292c7815-3bf0-43ef-a124-b6fe6fd5b27e>
+  PrefabRemaps:
+    []
+  Name: AgentInspectScript
+  Enabled: true
+  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/2dae2a27-8ce6-466a-8bff-622195c1b3a8>
   PrefabRemaps:
     []
@@ -645,6 +761,22 @@
     - !<own> a7da4af4-3d84-4acd-a31e-920a56b4c5c8
   Components:
     []
+- !<ScriptComponent/325b3634-1088-47f0-bbe6-d4f7782df4e2>
+  PrefabRemaps:
+    []
+  Name: GhostRollStepCardUI
+  Enabled: true
+  ScriptAsset: !<reference> b6fa8685-a8f3-406a-a5a0-7cbc08e3948f
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<RenderMeshVisual/335c5f8b-2917-49e8-8af5-220696e9bc09>
   PrefabRemaps:
     []
@@ -680,6 +812,27 @@
     - !<own> e42bbb9f-e951-4432-be2e-3cc712b1fc33
   Components:
     []
+- !<ScriptComponent/3422d948-96e6-4314-bf99-d59c3c6111b6>
+  PrefabRemaps:
+    []
+  Name: GhostRollMarkers
+  Enabled: true
+  ScriptAsset: !<reference> 5b34c6f0-f740-4fdc-bb8e-0921c4341b62
+  ScriptInputsDefault:
+    markerColor: true
+    markerDiameterCm: true
+    pulse: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 2dfce31c-3e3c-4778-aeb5-0e1196ef8c99
+      markerColor: !<Vec3> {x: 0.750000, y: 1.000000, z: 1.000000}
+      markerDiameterCm: !<float> 10.000000
+      pulse: true
+  ScriptTypes:
+    "":
+      {}
 - !<RenderMeshVisual/35501b69-b651-41e6-9b64-72a252df8105>
   PrefabRemaps:
     []
@@ -776,6 +929,21 @@
     - !<own> 988c408a-99dc-47e6-b7c4-efbf4bf8dc3c
   Components:
     []
+- !<SceneObject/3e671f5c-6f9b-4538-89fb-b4e9fdd55643>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7d4e1c1a-63f7-425d-b291-a582255c145a
+  Components:
+    []
 - !<SceneObject/4051028a-c608-4a97-b3d5-1a3912a7c007>
   PrefabRemaps:
     []
@@ -791,6 +959,23 @@
     - !<own> 7aa85bd8-d423-42cd-b190-473711e94929
   Components:
     []
+- !<SceneObject/41a4b128-2b55-4a80-b079-31e0bf9d860b>
+  PrefabRemaps:
+    []
+  Name: GhostRollAudio
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0f72323a-2fb3-428d-8ee5-337f3b823a7a
+    - !<own> d85af894-a18c-4ad2-b33c-109de44bfaac
+    - !<own> bd0174e0-25db-4f99-ad04-eb110376f62a
 - !<SceneObject/421c3378-3246-429d-bd2f-4ee81f6751a7>
   PrefabRemaps:
     []
@@ -806,6 +991,24 @@
     []
   Components:
     - !<own> 1f969daa-5809-4500-b314-98d91ccba131
+- !<SceneObject/42d459e8-19da-4862-9ece-4799eb6756be>
+  PrefabRemaps:
+    []
+  Name: PartnerFrame
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.000000, y: 0.000000, z: -135.500000}
+    Rotation: {x: 0.000000, y: -135.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> b9077eb3-a102-4905-8e41-501ac2722681
+    - !<own> daf44c45-210e-44ec-90f2-b537d66c32e0
+    - !<own> 8d45fdbc-1d13-430b-83af-2fdb753a8046
+    - !<own> d966b7c0-3d38-4071-8b47-3e676b7c355a
+  Components:
+    []
 - !<SceneObject/44097eaf-01da-45fb-8973-3bd8172618de>
   PrefabRemaps:
     []
@@ -851,6 +1054,21 @@
     - !<own> 8fe2a532-9bf3-4cde-b598-04ce5470718d
   Components:
     []
+- !<SceneObject/478d94db-8a31-4102-833e-580adafad8f3>
+  PrefabRemaps:
+    []
+  Name: LeafIndex
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9702dc62-9b8c-4221-9bc4-ac5508429d32
 - !<SceneObject/4c195c04-c397-454e-bd08-3485f37d84fe>
   PrefabRemaps:
     []
@@ -881,6 +1099,21 @@
     []
   Components:
     - !<own> 5f153ad7-2baa-4fd9-a298-0dcfad86da3b
+- !<SceneObject/51c1cfd4-b668-4cdd-b373-707c703833d7>
+  PrefabRemaps:
+    []
+  Name: CardStand
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 76370fe5-d99c-490a-87a8-b1eb8f7d4b73
+  Components:
+    []
 - !<SceneObject/52ecefe4-5642-445a-ad16-52ce818076bc>
   PrefabRemaps:
     []
@@ -911,6 +1144,21 @@
     - !<own> 46b79537-a269-46f1-9483-500d7a4170d6
   Components:
     []
+- !<SceneObject/5797d68b-a967-4cfe-90ba-ea1c2994e7b8>
+  PrefabRemaps:
+    []
+  Name: GhostRollArrowRoot
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: -70.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d55e30cb-f6c1-46e4-b0e1-de8a75092015
 - !<SceneObject/58ef319f-850e-40dd-8295-e6dc36ab4854>
   PrefabRemaps:
     []
@@ -1146,6 +1394,25 @@
     - !<own> 241be3d8-6f45-47d7-8b71-53778e375dc2
   Components:
     []
+- !<SceneObject/76370fe5-d99c-490a-87a8-b1eb8f7d4b73>
+  PrefabRemaps:
+    - 3e671f5c-6f9b-4538-89fb-b4e9fdd55643: 8a2acc12-57ad-4832-417d-c18fb4b28c29
+    - 76370fe5-d99c-490a-87a8-b1eb8f7d4b73: 05d13549-3507-45e2-693a-c7216e019d23
+    - 7d4e1c1a-63f7-425d-b291-a582255c145a: a4a2cb9b-76a1-46f9-5513-026b43379eae
+    - d8bb286a-8866-4502-89d0-da3b4dd8c30e: 32494e2a-5138-4d69-7528-3bea2f738d42
+    - f507474e-b4b2-4569-b036-da4bd8ec957d: e605bd9b-8d68-4a83-6437-dbb0a963a811
+  Name: CardStandMesh
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d8bb286a-8866-4502-89d0-da3b4dd8c30e
+  Components:
+    []
 - !<SceneObject/77a79970-63f4-4c7c-984a-539d2ef0c92a>
   PrefabRemaps:
     []
@@ -1210,6 +1477,21 @@
     - !<own> 3b4f5057-b516-4d3b-9c8d-14c81af2f505
   Components:
     []
+- !<SceneObject/7d4e1c1a-63f7-425d-b291-a582255c145a>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.090000, z: 0.000000}
+    Rotation: {x: 180.000000, y: 0.000000, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f507474e-b4b2-4569-b036-da4bd8ec957d
 - !<SceneObject/7e2075c6-0882-4275-8365-16a03da73298>
   PrefabRemaps:
     []
@@ -1417,6 +1699,21 @@
     - !<own> b859e31c-4c76-46bd-bd6a-042228e52728
   Components:
     []
+- !<SceneObject/8d45fdbc-1d13-430b-83af-2fdb753a8046>
+  PrefabRemaps:
+    []
+  Name: StepMarkers
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3422d948-96e6-4314-bf99-d59c3c6111b6
 - !<SceneObject/8fe2a532-9bf3-4cde-b598-04ce5470718d>
   PrefabRemaps:
     []
@@ -1448,6 +1745,22 @@
     - !<own> e9454e66-5d09-4a8a-bcd7-dea762326a48
   Components:
     []
+- !<ScriptComponent/9702dc62-9b8c-4221-9bc4-ac5508429d32>
+  PrefabRemaps:
+    []
+  Name: LeafIndex
+  Enabled: true
+  ScriptAsset: !<reference> 7df157c1-13a0-4a9c-99ac-b863de555bd2
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/988c408a-99dc-47e6-b7c4-efbf4bf8dc3c>
   PrefabRemaps:
     []
@@ -1522,6 +1835,23 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> 46ea93d6-d161-4453-9064-6ac11e1d6523
+  Components:
+    []
+- !<SceneObject/a33d8f46-6980-4c1b-8ed4-20746f4a0042>
+  PrefabRemaps:
+    []
+  Name: CardStation
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 40.400002, y: 0.000000, z: -149.600006}
+    Rotation: {x: 0.000000, y: -2.100000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 51c1cfd4-b668-4cdd-b373-707c703833d7
+    - !<own> 20f8350a-9347-446c-872d-ff149e465eec
+    - !<own> 199854d7-c528-48aa-a663-24d4e8c7d94c
   Components:
     []
 - !<SceneObject/a4b1ce71-4840-4493-bc52-58f3c13933e1>
@@ -1663,6 +1993,23 @@
     - !<own> f6687ab7-52ac-408d-a892-8a9559125450
   Components:
     []
+- !<ScriptComponent/b0bd2951-6d49-4a91-97eb-437451a05c65>
+  PrefabRemaps:
+    []
+  Name: GhostRollPartnerDummy
+  Enabled: true
+  ScriptAsset: !<reference> 693dec45-3026-4d55-a7d3-66cbfdff9600
+  ScriptInputsDefault:
+    dummyColor: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> 2b5a4c6d-bf3e-415b-869c-5890862df1b0
+      dummyColor: !<Vec3> {x: 0.800000, y: 0.820000, z: 0.850000}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/b22d97e6-4c06-4135-af29-d26adb2b9d86>
   PrefabRemaps:
     []
@@ -1753,6 +2100,21 @@
     - !<own> 44097eaf-01da-45fb-8973-3bd8172618de
   Components:
     []
+- !<SceneObject/b9077eb3-a102-4905-8e41-501ac2722681>
+  PrefabRemaps:
+    []
+  Name: PartnerDummy
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b0bd2951-6d49-4a91-97eb-437451a05c65
 - !<SceneObject/b93dfa60-41bd-4999-ac0f-4b2f1df2bdaf>
   PrefabRemaps:
     []
@@ -1768,6 +2130,22 @@
     - !<own> 11ac73c9-b802-4eb6-abf5-f73054ca7e20
   Components:
     []
+- !<ScriptComponent/b9f51187-35a4-4479-ac2b-790ddd313aa5>
+  PrefabRemaps:
+    []
+  Name: MessagingBridge
+  Enabled: true
+  ScriptAsset: !<reference> 9aa407db-2872-4afc-a162-cf7faf2a0f29
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/bb75b5ea-8baf-4d8d-bcf8-49bd79873881>
   PrefabRemaps:
     []
@@ -1828,6 +2206,26 @@
     - !<own> fe93d992-1114-4f1f-8bef-0a0bbd75747d
   Components:
     []
+- !<ScriptComponent/bd0174e0-25db-4f99-ad04-eb110376f62a>
+  PrefabRemaps:
+    []
+  Name: GhostRollAudioController
+  Enabled: true
+  ScriptAsset: !<reference> b3014eb3-3456-4db6-acf9-b91c1a072254
+  ScriptInputsDefault:
+    chimeVolume: true
+    tapVolume: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      chimeAudio: !<reference.AudioComponent> 0f72323a-2fb3-428d-8ee5-337f3b823a7a
+      tapAudio: !<reference.AudioComponent> d85af894-a18c-4ad2-b33c-109de44bfaac
+      chimeVolume: 0.800000
+      tapVolume: 0.350000
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/bf2095b6-c6f8-48c8-b840-e0a6cec0dc99>
   PrefabRemaps:
     []
@@ -1843,6 +2241,25 @@
     []
   Components:
     []
+- !<ScriptComponent/c56d880e-1518-47dc-a928-a27b68bace16>
+  PrefabRemaps:
+    []
+  Name: GhostRollGhost
+  Enabled: true
+  ScriptAsset: !<reference> 999d6a3a-18e2-4eb4-b030-2a6ff8f08d48
+  ScriptInputsDefault:
+    ghostColor: true
+    ghostOpacity: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      material: !<reference.Material> bf09fb96-aa31-4a8f-99dd-85ebc4bdee98
+      ghostColor: !<Vec3> {x: 0.350000, y: 0.950000, z: 1.000000}
+      ghostOpacity: 0.550000
+  ScriptTypes:
+    "":
+      {}
 - !<ScriptComponent/c8e031d3-a8a1-468a-a419-427f8556de4c>
   PrefabRemaps:
     []
@@ -2021,6 +2438,24 @@
     - !<own> 38562bff-09c5-4232-bff1-7ea62a1e7ec5
   Components:
     []
+- !<ScriptComponent/d55e30cb-f6c1-46e4-b0e1-de8a75092015>
+  PrefabRemaps:
+    []
+  Name: GhostRollArrowUI
+  Enabled: true
+  ScriptAsset: !<reference> 05206627-df58-46e9-b1bc-957fb55f71d3
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      camera: !<reference.Camera> 00000000-0000-0065-0000-000000000065
+      arrowSizeCm: !<float> 4.000000
+      edgeFactor: 0.380000
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/d5f63266-b1ce-419f-847b-3c9f347b3ee2>
   PrefabRemaps:
     []
@@ -2034,6 +2469,38 @@
     HasSegmentScaleCompensation: false
   Children:
     - !<own> bbcbfc17-8d65-4333-bce1-6f7239f690b8
+  Components:
+    []
+- !<AudioComponent/d85af894-a18c-4ad2-b33c-109de44bfaac>
+  PrefabRemaps:
+    []
+  Name: Audio
+  Enabled: true
+  AudioTrack: !<reference> 14ab9180-ab4c-4793-a2b7-20fffdec0388
+  EnableAutoplayLoop: false
+  Volume: 0.350000
+  EnableMixToSnap: false
+  RecordVolume: 1.000000
+  EnableSpatialAudio: false
+  EnableDistanceEffect: false
+  CurveType: Logarithm
+  MinDistance: 0.000000
+  MaxDistance: 100.000000
+  EnableDirectivityEffect: false
+  EnablePositionEffect: false
+- !<SceneObject/d8bb286a-8866-4502-89d0-da3b4dd8c30e>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3e671f5c-6f9b-4538-89fb-b4e9fdd55643
   Components:
     []
 - !<SceneObject/d9071294-12e8-425f-98f1-bf308a02639e>
@@ -2066,6 +2533,21 @@
     - !<own> 74d13517-1dbf-42e6-b536-27afc4909c65
   Components:
     []
+- !<SceneObject/d966b7c0-3d38-4071-8b47-3e676b7c355a>
+  PrefabRemaps:
+    []
+  Name: MatFocus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 6.400000, y: 25.600000, z: -9.300000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
 - !<SceneObject/da214b27-43a7-4db4-90fd-993798e859d9>
   PrefabRemaps:
     []
@@ -2096,6 +2578,21 @@
     - !<own> f74a6bbb-4fba-4d8b-9b4e-64dd1c3e9ac3
   Components:
     []
+- !<SceneObject/daf44c45-210e-44ec-90f2-b537d66c32e0>
+  PrefabRemaps:
+    []
+  Name: GhostFigure
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c56d880e-1518-47dc-a928-a27b68bace16
 - !<SceneObject/dcc36a33-e23d-48f3-8e96-f9c9fd3cd030>
   PrefabRemaps:
     []
@@ -2126,6 +2623,44 @@
     - !<own> d4a9c5e3-fe96-4824-9b20-59f5ad39eabd
   Components:
     []
+- !<ScriptComponent/e095ca4a-8bb7-40c8-a320-31b9e1f8dbbf>
+  PrefabRemaps:
+    []
+  Name: GhostRollMain
+  Enabled: true
+  ScriptAsset: !<reference> 4a88a5c0-b823-46c3-8c5b-9ce07983a989
+  ScriptInputsDefault:
+    eyeHeightCm: true
+    introHoldSec: true
+    ghostPlaySec: true
+    ghostFadeSec: true
+    replaySpeed: true
+    offscreenMarginDeg: true
+    logState: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      eyeHeightCm: !<float> 75.000000
+      introHoldSec: 1.500000
+      ghostPlaySec: !<float> 3.000000
+      ghostFadeSec: 0.600000
+      replaySpeed: 0.500000
+      offscreenMarginDeg: !<float> 5.000000
+      logState: true
+      camera: !<reference.Camera> 00000000-0000-0065-0000-000000000065
+      partnerFrame: !<reference.SceneObject> 42d459e8-19da-4862-9ece-4799eb6756be
+      matFocus: !<reference.SceneObject> d966b7c0-3d38-4071-8b47-3e676b7c355a
+      dummy: !<MappingBased.AssignableType_1> b0bd2951-6d49-4a91-97eb-437451a05c65
+      ghost: !<MappingBased.AssignableType_2> c56d880e-1518-47dc-a928-a27b68bace16
+      markers: !<MappingBased.AssignableType_3> 3422d948-96e6-4314-bf99-d59c3c6111b6
+      audio: !<MappingBased.AssignableType_4> bd0174e0-25db-4f99-ad04-eb110376f62a
+      stepCard: !<MappingBased.AssignableType_5> 325b3634-1088-47f0-bbe6-d4f7782df4e2
+      controlBar: !<MappingBased.AssignableType_6> 1d81ac80-68c0-4c21-99c5-27fe3a7fbf8d
+      arrow: !<MappingBased.AssignableType_7> d55e30cb-f6c1-46e4-b0e1-de8a75092015
+  ScriptTypes:
+    "":
+      {}
 - !<RenderMeshVisual/e1031f7e-3474-489f-a529-282f7192f812>
   PrefabRemaps:
     []
@@ -2285,6 +2820,26 @@
   Components:
     - !<own> d3e2fbc5-8795-4913-9af6-c8626f8e6d9c
     - !<own> 275aeb4d-77ac-4b1b-811e-907652542110
+- !<RenderMeshVisual/f507474e-b4b2-4569-b036-da4bd8ec957d>
+  PrefabRemaps:
+    []
+  Name: geometry_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d8b0b0f4-549b-4650-bd58-5d4caa84eefc
+  Mesh: !<reference> 119a6201-f2fa-4b58-b74d-88712557f242
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
 - !<SceneObject/f5d74682-203a-4970-81ea-9fa7b88c96bb>
   PrefabRemaps:
     - 0847d2bb-a13f-4c4a-a404-169f67308f6f: d4da8107-4c33-4f45-469e-e20df6a6ac7e
@@ -2364,6 +2919,37 @@
     - !<own> a7526b33-fca3-4f28-8e32-b0e9aa13c4b4
   Components:
     []
+- !<SceneObject/f837c4c6-8753-45d4-9fd8-74093646efc3>
+  PrefabRemaps:
+    []
+  Name: LEAF Plugin Bridge
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b9f51187-35a4-4479-ac2b-790ddd313aa5
+- !<ScriptComponent/fad8f075-f935-4d48-8f94-811b8aef912f>
+  PrefabRemaps:
+    []
+  Name: AgentInteractScript
+  Enabled: true
+  ScriptAsset: !<reference> 29091811-e792-46be-bfa4-28ddec5f11be
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/fcc185fc-4e88-4e9e-9c71-40bd83b1b0ed>
   PrefabRemaps:
     []

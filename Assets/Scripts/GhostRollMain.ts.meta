@@ -1,0 +1,95 @@
+- !<AssetImportMetadata/c68db118-dfee-4122-90d0-34b6e007045a>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4a88a5c0-b823-46c3-8c5b-9ce07983a989
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4a88a5c0-b823-46c3-8c5b-9ce07983a989
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 8507347b-dad7-4efd-84f1-917de4eed611
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/8507347b-dad7-4efd-84f1-917de4eed611>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d6154315-0131-446e-831d-d5437f43bc61
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arrow: false
+    audio: false
+    camera: false
+    controlBar: false
+    dummy: false
+    eyeHeightCm: false
+    ghost: false
+    ghostFadeSec: false
+    ghostPlaySec: false
+    introHoldSec: false
+    logState: false
+    markers: false
+    matFocus: false
+    offscreenMarginDeg: false
+    partnerFrame: false
+    replaySpeed: false
+    stepCard: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - eyeHeightCm: !<float> 75.000000
+      introHoldSec: 1.500000
+      ghostPlaySec: !<float> 3.000000
+      ghostFadeSec: 0.600000
+      replaySpeed: 0.500000
+      offscreenMarginDeg: !<float> 5.000000
+      logState: true
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      partnerFrame: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      matFocus: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dummy: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      ghost: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      markers: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      stepCard: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      controlBar: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      arrow: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float eyeHeightCm = 75 {"hint":"Kneeling eye height above the mat (cm): the layout is designed from this eye; also the floor fallback drop below the start camera", "widget":"slider", "min":40, "max":180, "step":1}'
+    - '// @input float introHoldSec = 1.5 {"hint":"Seconds the card shows (and the ghost holds its start pose) before the ghost moves", "widget":"slider", "min":0.5, "max":4, "step":0.1}'
+    - '// @input float ghostPlaySec = 3 {"hint":"Seconds the ghost takes to play one step at 1x", "widget":"slider", "min":1, "max":8, "step":0.1}'
+    - '// @input float ghostFadeSec = 0.6 {"hint":"Seconds the ghost takes to fade out at the end of a step", "widget":"slider", "min":0.2, "max":2, "step":0.05}'
+    - '// @input float replaySpeed = 0.5 {"hint":"Playback speed used by Replay", "widget":"slider", "min":0.25, "max":1, "step":0.05}'
+    - '// @input float offscreenMarginDeg = 5 {"hint":"Degrees beyond the view edge before the off-screen arrow appears", "widget":"slider", "min":0, "max":15, "step":0.5}'
+    - '// @input bool logState = true {"hint":"Print [GhostRoll] state lines (floor, anchor, phase changes, inputs, arrow)"}'
+    - "// @input Component.Camera camera {\"hint\":\"Camera component on 'Camera Object'\"}"
+    - "// @input SceneObject partnerFrame {\"hint\":\"PartnerFrame: mat point under the partner's hips (frame of all technique data)\"}"
+    - "// @input SceneObject matFocus {\"hint\":\"MatFocus: centre of the start view and the off-screen arrow's target\"}"
+    - // @input AssignableType_1 dummy
+    - // @input AssignableType_2 ghost
+    - // @input AssignableType_3 markers
+    - // @input AssignableType_4 audio
+    - // @input AssignableType_5 stepCard
+    - // @input AssignableType_6 controlBar
+    - // @input AssignableType_7 arrow

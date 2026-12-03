@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/61102c38-f49d-4629-b133-65126a62d753>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 05206627-df58-46e9-b1bc-957fb55f71d3
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 05206627-df58-46e9-b1bc-957fb55f71d3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 570f3c6b-dc80-4607-84d7-77ad5fc4b638
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/570f3c6b-dc80-4607-84d7-77ad5fc4b638>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 0aa19980-7cf9-4535-8d90-d932a40c7fc1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arrowSizeCm: false
+    camera: false
+    edgeFactor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      arrowSizeCm: !<float> 0.000000
+      edgeFactor: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Component.Camera camera {"hint":"Camera used to size the view plane. Falls back to the first Camera up the parent chain."}'
+    - '// @input float arrowSizeCm {"hint":"Arrow icon edge length in cm."}'
+    - '// @input float edgeFactor {"hint":"Fraction of the view half-extent where the arrow sits (0..1)."}'

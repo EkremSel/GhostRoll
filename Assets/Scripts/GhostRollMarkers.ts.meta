@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/d6b561d3-2f3e-48db-96ad-2c847839e080>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5b34c6f0-f740-4fdc-bb8e-0921c4341b62
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5b34c6f0-f740-4fdc-bb8e-0921c4341b62
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a8ddbe68-d87d-464b-b8f3-e33a202ca60b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a8ddbe68-d87d-464b-b8f3-e33a202ca60b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 691de173-c506-494d-9d6c-3d9f044f6e41
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    markerColor: false
+    markerDiameterCm: false
+    material: false
+    pulse: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      markerColor: !<Vec3> {x: 0.750000, y: 1.000000, z: 1.000000}
+      markerDiameterCm: !<float> 10.000000
+      pulse: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.Material material {"hint":"GhostRollMarker.mat: Unlit bright cyan-white (cloned at runtime)"}'
+    - '// @input vec3 markerColor = {0.75,1,1} {"widget":"color"}'
+    - '// @input float markerDiameterCm = 10 {"widget":"slider", "min":6, "max":16, "step":0.5}'
+    - // @input bool pulse = true

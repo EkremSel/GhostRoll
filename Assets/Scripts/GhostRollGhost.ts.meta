@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/a9bec960-d688-42fd-997c-fa714357bf08>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 999d6a3a-18e2-4eb4-b030-2a6ff8f08d48
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 999d6a3a-18e2-4eb4-b030-2a6ff8f08d48
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 949a4f50-95bf-49a4-8f54-503763734ab8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/949a4f50-95bf-49a4-8f54-503763734ab8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d97b8ed4-44cf-4154-ba9f-50c5cac7f034
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    ghostColor: false
+    ghostOpacity: false
+    material: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      ghostColor: !<Vec3> {x: 0.350000, y: 0.950000, z: 1.000000}
+      ghostOpacity: 0.550000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.Material material {"hint":"GhostRollGhost.mat: Unlit, alpha-blended (cloned at runtime into a depth pre-pass + colour pass + highlight material)"}'
+    - '// @input vec3 ghostColor = {0.35,0.95,1} {"widget":"color"}'
+    - '// @input float ghostOpacity = 0.55 {"widget":"slider", "min":0.2, "max":1, "step":0.05}'

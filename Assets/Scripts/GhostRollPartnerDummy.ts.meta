@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/2fdb0541-eb42-4d77-9cbc-2ab7a668e0a7>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 693dec45-3026-4d55-a7d3-66cbfdff9600
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 693dec45-3026-4d55-a7d3-66cbfdff9600
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 2cba4322-6939-4907-bc2c-768bf8ed96b4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/2cba4322-6939-4907-bc2c-768bf8ed96b4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 81fa3e36-81fa-470b-998d-789b15466793
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    dummyColor: false
+    material: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      dummyColor: !<Vec3> {x: 0.800000, y: 0.820000, z: 0.850000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.Material material {"hint":"GhostRollDummy.mat: PBR light grey, roughness ~0.8 (cloned at runtime)"}'
+    - '// @input vec3 dummyColor = {0.8,0.82,0.85} {"widget":"color"}'

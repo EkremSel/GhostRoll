@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/4ffc5718-ec1a-4f1f-a534-92768ec2a435>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> b3014eb3-3456-4db6-acf9-b91c1a072254
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> b3014eb3-3456-4db6-acf9-b91c1a072254
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> aade6cdb-6af1-4d20-b16e-48b2677cd2dd
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/aade6cdb-6af1-4d20-b16e-48b2677cd2dd>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 34b1aa9f-057e-4e28-ac4c-de437f9051d7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chimeAudio: false
+    chimeVolume: false
+    tapAudio: false
+    tapVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chimeAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      tapAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      chimeVolume: 0.800000
+      tapVolume: 0.350000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Component.AudioComponent chimeAudio {"hint":"AudioComponent playing StepChime.wav"}'
+    - '// @input Component.AudioComponent tapAudio {"hint":"AudioComponent playing ButtonTap.wav"}'
+    - '// @input float chimeVolume = 0.8 {"widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float tapVolume = 0.35 {"widget":"slider", "min":0, "max":1, "step":0.05}'
